@@ -4,7 +4,6 @@ import cors from "cors";
 import connectDB from "./config/db.js";
 import { errorHandler } from "./middleware/errorMiddleware.js";
 
-
 import authRoutes from "./routes/authRoutes.js";
 import productRoutes from "./routes/productRoutes.js";
 import cartRoutes from "./routes/cartRoutes.js";
@@ -14,7 +13,10 @@ dotenv.config();
 connectDB();
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: "https://e-commerce-maison-one.vercel.app/",
+  credentials: true
+}));
 app.use(express.json());
 
 // Routes

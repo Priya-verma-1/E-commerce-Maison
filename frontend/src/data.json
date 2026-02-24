@@ -1,0 +1,193 @@
+{
+  "products": [
+    {
+      "_id": "prod001",
+      "name": "Linen Blazer",
+      "price": 285,
+      "description": "Expertly tailored from 100% Belgian linen, this blazer offers effortless structure with a relaxed silhouette. Features a single-button closure, welt pockets, and a half-lining for breathability. Perfect for elevated casual or business casual occasions.",
+      "category": "Outerwear",
+      "image": "https://images.unsplash.com/photo-1594938298603-c8148c4b4ede?w=600&q=80",
+      "stock": 12,
+      "rating": 4.8,
+      "numReviews": 34
+    },
+    {
+      "_id": "prod002",
+      "name": "Silk Slip Dress",
+      "price": 195,
+      "description": "Crafted from pure Mulberry silk with a fluid drape that moves beautifully. The adjustable spaghetti straps and subtle bias cut create a flattering silhouette for all body types. Available in champagne and midnight.",
+      "category": "Dresses",
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600&q=80",
+      "stock": 8,
+      "rating": 4.9,
+      "numReviews": 67
+    },
+    {
+      "_id": "prod003",
+      "name": "Merino Turtleneck",
+      "price": 145,
+      "description": "Ultra-fine 18.5 micron Merino wool for exceptional softness against the skin. The ribbed turtleneck and cuffs add texture while maintaining a refined, clean profile. Machine washable.",
+      "category": "Tops",
+      "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80",
+      "stock": 20,
+      "rating": 4.7,
+      "numReviews": 89
+    },
+    {
+      "_id": "prod004",
+      "name": "Wide-Leg Trousers",
+      "price": 220,
+      "description": "Cut from a luxurious wool-crepe blend, these wide-leg trousers feature a high-rise waist and elegant drape. Side pockets and an invisible zip closure create a clean, uninterrupted line.",
+      "category": "Bottoms",
+      "image": "https://images.unsplash.com/photo-1594938298603-c8148c4b4ede?w=600&q=80",
+      "stock": 15,
+      "rating": 4.6,
+      "numReviews": 42
+    },
+    {
+      "_id": "prod005",
+      "name": "Cashmere Cardigan",
+      "price": 320,
+      "description": "Two-ply Grade A cashmere with a generous oversized fit. The dropped shoulders and ribbed trim give this piece a relaxed luxurious feel. A wardrobe essential that only gets better with age.",
+      "category": "Tops",
+      "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80",
+      "stock": 6,
+      "rating": 4.9,
+      "numReviews": 112
+    },
+    {
+      "_id": "prod006",
+      "name": "Structured Coat",
+      "price": 495,
+      "description": "A masterpiece of tailoring in double-faced wool. The notch lapels, flap pockets, and sharp shoulders create a silhouette that commands attention. Fully lined in natural silk.",
+      "category": "Outerwear",
+      "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&q=80",
+      "stock": 4,
+      "rating": 5.0,
+      "numReviews": 28
+    },
+    {
+      "_id": "prod007",
+      "name": "Organic Cotton Shirt",
+      "price": 110,
+      "description": "Made from GOTS-certified organic cotton with a relaxed fit and subtle texture. The popover style with two chest pockets and a clean hem makes it effortlessly versatile.",
+      "category": "Tops",
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80",
+      "stock": 30,
+      "rating": 4.5,
+      "numReviews": 56
+    },
+    {
+      "_id": "prod008",
+      "name": "Midi Wrap Skirt",
+      "price": 165,
+      "description": "A timeless wrap silhouette in a fluid viscose-linen blend. The adjustable tie waist flatters every figure, while the side slit adds movement. Elegant enough for evenings, relaxed enough for weekends.",
+      "category": "Bottoms",
+      "image": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=600&q=80",
+      "stock": 10,
+      "rating": 4.7,
+      "numReviews": 38
+    },
+    {
+      "_id": "prod009",
+      "name": "Tailored Shorts",
+      "price": 130,
+      "description": "Sharp Bermuda-length shorts in a sophisticated wool-blend suiting fabric. Belt loops, side pockets, and a flat front give these a refined, polished look that elevates the warm-weather wardrobe.",
+      "category": "Bottoms",
+      "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f43?w=600&q=80",
+      "stock": 18,
+      "rating": 4.4,
+      "numReviews": 22
+    },
+    {
+      "_id": "prod010",
+      "name": "Maxi Linen Dress",
+      "price": 240,
+      "description": "Floor-grazing linen dress with a relaxed, editorial feel. The deep V-neck, gathered waist, and tiered skirt create beautiful movement. Washes to a perfect lived-in softness.",
+      "category": "Dresses",
+      "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600&q=80",
+      "stock": 7,
+      "rating": 4.8,
+      "numReviews": 51
+    },
+    {
+      "_id": "prod011",
+      "name": "Leather Belt",
+      "price": 85,
+      "description": "Full-grain vegetable-tanned leather belt with a brushed brass buckle. Ages beautifully with wear to develop a personal patina. Available in cognac and black.",
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80",
+      "stock": 25,
+      "rating": 4.6,
+      "numReviews": 74
+    },
+    {
+      "_id": "prod012",
+      "name": "Knit Polo Shirt",
+      "price": 125,
+      "description": "Fine-knit polo in Pima cotton with a subtle texture. The clean collar, two-button placket, and slightly curved hem make this a refined take on a classic.",
+      "category": "Tops",
+      "image": "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?w=600&q=80",
+      "stock": 22,
+      "rating": 4.5,
+      "numReviews": 33
+    }
+  ],
+  "orders": [
+    {
+      "_id": "ord001",
+      "user": "user001",
+      "products": [
+        { "product": "prod001", "name": "Linen Blazer", "price": 285, "quantity": 1, "image": "https://images.unsplash.com/photo-1594938298603-c8148c4b4ede?w=200&q=80" },
+        { "product": "prod003", "name": "Merino Turtleneck", "price": 145, "quantity": 2, "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=200&q=80" }
+      ],
+      "totalPrice": 575,
+      "status": "Delivered",
+      "createdAt": "2024-12-15T10:30:00Z"
+    },
+    {
+      "_id": "ord002",
+      "user": "user001",
+      "products": [
+        { "product": "prod002", "name": "Silk Slip Dress", "price": 195, "quantity": 1, "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=200&q=80" }
+      ],
+      "totalPrice": 195,
+      "status": "Processing",
+      "createdAt": "2025-01-08T14:20:00Z"
+    },
+    {
+      "_id": "ord003",
+      "user": "user002",
+      "products": [
+        { "product": "prod006", "name": "Structured Coat", "price": 495, "quantity": 1, "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=200&q=80" }
+      ],
+      "totalPrice": 495,
+      "status": "Shipped",
+      "createdAt": "2025-01-20T09:15:00Z"
+    }
+  ],
+  "users": [
+    {
+      "_id": "user001",
+      "name": "Sophie Laurent",
+      "email": "sophie@example.com",
+      "role": "user",
+      "createdAt": "2024-11-01T08:00:00Z"
+    },
+    {
+      "_id": "user002",
+      "name": "Marcus Webb",
+      "email": "marcus@example.com",
+      "role": "user",
+      "createdAt": "2024-10-15T12:00:00Z"
+    },
+    {
+      "_id": "admin001",
+      "name": "Admin User",
+      "email": "admin@maison.com",
+      "role": "admin",
+      "createdAt": "2024-09-01T08:00:00Z"
+    }
+  ],
+  "categories": ["All", "Tops", "Bottoms", "Dresses", "Outerwear", "Accessories"]
+}

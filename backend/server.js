@@ -14,7 +14,7 @@ connectDB();
 
 const app = express();
 app.use(cors({
-  origin: "https://e-commerce-maison-one.vercel.app/",
+  origin: "https://e-commerce-maison-one.vercel.app",
   credentials: true
 }));
 app.use(express.json());

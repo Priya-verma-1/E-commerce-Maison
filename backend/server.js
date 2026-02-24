@@ -13,10 +13,26 @@ dotenv.config();
 connectDB();
 
 const app = express();
+
+const allowedOrigins = [
+  "https://e-commerce-maison-one.vercel.app",
+  "https://e-commerce-maison-n0iaas2dv-priya-vermas-projects-26dd8efd.vercel.app"
+];
+
 app.use(cors({
-  origin: "https://e-commerce-maison-one.vercel.app",
+  origin: function(origin, callback){
+    if(!origin || allowedOrigins.includes(origin)){
+      callback(null, true)
+    } else {
+      callback(new Error("Not allowed by CORS"))
+    }
+  },
   credentials: true
 }));
+// app.use(cors({
+//   origin: "https://e-commerce-maison-one.vercel.app",
+//   credentials: true
+// }));
 app.use(express.json());
 
 // Routes
